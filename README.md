@@ -6,10 +6,6 @@
   Oxylabs AI Studio MCP Server
 </h1>
 
-> **This project is no longer supported.**
-> It stays available for existing users but will not receive further updates.
-> For current Oxylabs tools and integrations, see [github.com/oxylabs](https://github.com/oxylabs).
-
 [![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/3-ai-studio-mcp-py.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=oxylabs-ai-studio-mcp-py&utm_campaign=banner&groupid=877)
 
 <div align="center">

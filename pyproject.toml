@@ -1,6 +1,6 @@
 [project]
 name = "oxylabs-ai-studio-mcp"
-version = "0.1.4"
+version = "0.1.5"
 description = "oxylabs ai studio mcp server"
 readme = "README.md"
 keywords = ["oxylabs", "ai", "studio", "mcp"]

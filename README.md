@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/logo.svg" alt="Oxylabs + MCP">
+  <img src="https://raw.githubusercontent.com/oxylabs/oxylabs-ai-studio-mcp-py/main/assets/logo.svg" alt="Oxylabs + MCP">
 </p>
 <h1 align="center" style="border-bottom: none;">
   Oxylabs AI Studio MCP Server
